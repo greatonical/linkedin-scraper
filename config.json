@@ -1,0 +1,148 @@
+{
+  "active_roles": [
+    "media_buyer",
+    "blockchain",
+    "devops",
+    "backend",
+    "frontend"
+  ],
+  "roles": {
+    "media_buyer": [
+      "hiring meta ads",
+      "looking for media buyer",
+      "\"need a Facebook ads expert\"",
+      "\"can anyone recommend a media buyer\"",
+      "looking for a paid media specialist",
+      "recommend media buyer",
+      "hiring media buyer",
+      "Media Specialist Jobs"
+    ],
+    "blockchain": [
+      "hiring blockchain developer",
+      "looking for a smart contract specialist",
+      "\"need a solidity expert\"",
+      "\"can anyone recommend a web3 developer\"",
+      "looking for crypto engineer",
+      "recommend blockchain developer"
+    ],
+    "devops": [
+      "hiring devops engineer",
+      "looking for a platform engineer",
+      "\"need an SRE expert\"",
+      "\"can anyone recommend a devops engineer\"",
+      "looking for infrastructure engineer",
+      "recommend devops specialist"
+    ],
+    "backend": [
+      "hiring backend developer",
+      "looking for a backend specialist",
+      "\"need a nodejs expert\"",
+      "\"can anyone recommend a backend engineer\"",
+      "looking for software engineer",
+      "recommend backend developer"
+    ],
+    "frontend": [
+      "hiring frontend developer",
+      "looking for a frontend specialist",
+      "\"need a react developer\"",
+      "\"can anyone recommend a frontend engineer\"",
+      "looking for UI developer",
+      "recommend frontend developer"
+    ],
+    "copywriter": [
+      "hiring copywriter",
+      "email marketer needed",
+      "direct response copywriter"
+    ]
+  },
+  "allowed_countries": [
+    "United States",
+    "USA",
+    "United Kingdom",
+    "UK",
+    "Canada",
+    "Germany",
+    "France",
+    "Netherlands",
+    "Spain",
+    "Italy",
+    "Sweden",
+    "Norway",
+    "Denmark",
+    "Ireland",
+    "Switzerland",
+    "Belgium",
+    "Austria",
+    "Portugal",
+    "Finland",
+    "Poland",
+    "Czech Republic",
+    "Hungary",
+    "Romania",
+    "Greece"
+  ],
+  "allowed_keywords": [
+    "US-based",
+    "UK-based",
+    "Europe-based",
+    "Remote US",
+    "Remote UK",
+    "Remote Europe",
+    "North America",
+    "EU only"
+  ],
+  "scoring": {
+    "tier1_countries": [
+      "United States",
+      "USA",
+      "Canada",
+      "United Kingdom",
+      "UK"
+    ],
+    "tier1_score": 2,
+    "tier2_countries": [
+      "Germany",
+      "France",
+      "Netherlands",
+      "Spain",
+      "Italy",
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Ireland",
+      "Switzerland",
+      "Belgium",
+      "Austria",
+      "Portugal",
+      "Finland"
+    ],
+    "tier2_score": 1,
+    "tier3_countries": [
+      "Poland",
+      "Czech Republic",
+      "Hungary",
+      "Romania",
+      "Greece"
+    ],
+    "tier3_score": 1,
+    "min_score": 2,
+    "min_confidence": 0.6,
+    "require_remote": true,
+    "allow_hybrid": false,
+    "allow_unknown_work_mode": false
+  },
+  "scraper": {
+    "posts_per_keyword": 12,
+    "scroll_delay_min_ms": 2500,
+    "scroll_delay_max_ms": 6000,
+    "between_keyword_delay_min_s": 20,
+    "between_keyword_delay_max_s": 45,
+    "headless": true,
+    "max_keywords_per_run": 10,
+    "shuffle_keywords": true
+  },
+  "ai": {
+    "provider": "groq",
+    "model": "llama-3.1-8b-instant"
+  }
+}

@@ -1,0 +1,36 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Claude Code (local-only settings; project-wide settings/skills stay tracked)
+.claude/settings.local.json
+
+# Project runtime data (session, db, logs, debug dumps)
+data/posts.db
+data/posts.db-*
+data/session/
+data/profile/
+data/network_dumps/
+data/debug_page.html
+logs/
+*.log
+*.log.*
